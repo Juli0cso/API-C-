@@ -1,0 +1,107 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;700&display=swap');
+
+
+body.swagger-ui {
+    font-family: 'Inter', sans-serif;
+    background-color: #1e1e1e; 
+    color: #e0e0e0; 
+}
+
+
+.swagger-ui .topbar {
+    background-color: #252526; 
+    border-bottom: 2px solid #007acc; 
+}
+
+
+.swagger-ui .info {
+    margin-top: 30px;
+    background: none;  
+    color: #aaaaaa; 
+}
+.swagger-ui .info .title {
+    color: #ffffff; 
+    font-size: 2.5em;
+    font-weight: 700;
+}
+
+
+.swagger-ui .opblock-tag-section .opblock-tag {
+    background: #252526; 
+    border: 1px solid #3d3d3d;
+    color: #e0e0e0;
+    font-size: 1.2em;
+    font-weight: 700;
+}
+
+
+.swagger-ui .opblock {
+    background: #252526; 
+    border-color: #3d3d3d;
+    margin-bottom: 15px;
+}
+
+.swagger-ui .opblock .opblock-summary-path {
+    color: #e0e0e0; 
+    font-weight: 700;
+    font-size: 1.1em;
+}
+
+.swagger-ui .opblock .opblock-summary-description {
+    color: #aaaaaa; 
+}
+
+
+.swagger-ui .opblock.opblock-post {
+    border-left: 5px solid #28a745;
+}
+.swagger-ui .opblock.opblock-post .opblock-summary-method {
+    background: #28a745;
+}
+
+
+.swagger-ui .opblock.opblock-get {
+    border-left: 5px solid #007acc;
+}
+.swagger-ui .opblock.opblock-get .opblock-summary-method {
+    background: #007acc;
+}
+
+
+.swagger-ui .opblock.opblock-put {
+    border-left: 5px solid #f0ad4e;
+}
+.swagger-ui .opblock.opblock-put .opblock-summary-method {
+    background: #f0ad4e;
+}
+
+
+.swagger-ui .opblock.opblock-delete {
+    border-left: 5px solid #d9534f;
+}
+.swagger-ui .opblock.opblock-delete .opblock-summary-method {
+    background: #d9534f;
+}
+
+
+.swagger-ui .btn.try-out {
+    border: 2px solid #007acc; 
+    color: #007acc;
+}
+.swagger-ui .btn.try-out:hover {
+    background: #007acc; 
+    color: #fff;
+}
+
+.swagger-ui .btn.execute {
+    background-color: #28a745; 
+    border: 2px solid #28a745;
+}
+
+.swagger-ui section.models {
+    background: #252526; 
+    border: 1px solid #3d3d3d;
+}
+.swagger-ui .model-title {
+    color: #e0e0e0;
+}
